@@ -1,0 +1,11 @@
+{
+  "name": "mathedu-web",
+  "compatibility_date": "2026-12-08",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mathedu-db",
+      "database_id": "03fccca7-de65-41a7-ac58-3591f7ac8980"
+    }
+  ]
+}
