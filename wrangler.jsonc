@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "mathedu-web",
+  "name": "mathedu-claudeflare",
   "main": "_worker.js",
   "compatibility_date": "2026-12-08",
   "assets": {
